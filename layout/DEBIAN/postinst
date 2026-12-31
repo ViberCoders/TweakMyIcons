@@ -1,0 +1,5 @@
+#!/bin/sh
+d=/var/jb/var/mobile/Library/TweakMyIcons
+mkdir -p "$d/Icons"
+chown -R 501:501 "$d"
+exit 0

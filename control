@@ -1,0 +1,10 @@
+Package: com.0utlier.tweakmyicons
+Name: TweakMyIcons
+Version: 1.0.1
+Architecture: iphoneos-arm64
+Description: Add, change or remove tweak icons.
+Maintainer: 0utlier
+Author: 0utlier
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Icon: file:///var/jb/Library/PreferenceBundles/TweakMyIconsPrefs.bundle/icon@3x.png
